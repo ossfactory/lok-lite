@@ -1,0 +1,121 @@
+================================================================================
+AGPL-3.0 SOURCE HEADER BOILERPLATE
+================================================================================
+
+Paste the appropriate version at the top of each source file.
+Replace <PROJECT_NAME>, <YYYY>, and <YOUR LEGAL NAME or ENTITY>.
+
+The text comes from the AGPL-3.0 "How to Apply" appendix and should not be
+modified except for the three placeholders.
+
+--------------------------------------------------------------------------------
+For Python, Ruby, Shell, YAML (# comments)
+--------------------------------------------------------------------------------
+
+# <PROJECT_NAME> — <one line description of what the file does>
+# Copyright (C) <YYYY> <YOUR LEGAL NAME or ENTITY>
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU Affero General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU Affero General Public License for more details.
+#
+# You should have received a copy of the GNU Affero General Public License
+# along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+--------------------------------------------------------------------------------
+For JavaScript, TypeScript, Go, Rust, Java, C, C++ (// comments)
+--------------------------------------------------------------------------------
+
+// <PROJECT_NAME> — <one line description of what the file does>
+// Copyright (C) <YYYY> <YOUR LEGAL NAME or ENTITY>
+//
+// This program is free software: you can redistribute it and/or modify
+// it under the terms of the GNU Affero General Public License as published by
+// the Free Software Foundation, either version 3 of the License, or
+// (at your option) any later version.
+//
+// This program is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+// GNU Affero General Public License for more details.
+//
+// You should have received a copy of the GNU Affero General Public License
+// along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+--------------------------------------------------------------------------------
+For C, C++, CSS (/* */ block comments)
+--------------------------------------------------------------------------------
+
+/*
+ * <PROJECT_NAME> — <one line description of what the file does>
+ * Copyright (C) <YYYY> <YOUR LEGAL NAME or ENTITY>
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU Affero General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU Affero General Public License for more details.
+ *
+ * You should have received a copy of the GNU Affero General Public License
+ * along with this program.  If not, see <https://www.gnu.org/licenses/>.
+ */
+
+--------------------------------------------------------------------------------
+For HTML, XML (<!-- --> comments)
+--------------------------------------------------------------------------------
+
+<!--
+  <PROJECT_NAME> — <one line description of what the file does>
+  Copyright (C) <YYYY> <YOUR LEGAL NAME or ENTITY>
+
+  This program is free software: you can redistribute it and/or modify
+  it under the terms of the GNU Affero General Public License as published by
+  the Free Software Foundation, either version 3 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU Affero General Public License for more details.
+
+  You should have received a copy of the GNU Affero General Public License
+  along with this program.  If not, see <https://www.gnu.org/licenses/>.
+-->
+
+--------------------------------------------------------------------------------
+Short (SPDX) variant — acceptable for small/utility files
+--------------------------------------------------------------------------------
+
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) <YYYY> <YOUR LEGAL NAME or ENTITY>
+
+(Use the comment style appropriate for the language. SPDX identifiers are
+recognized by most license-scanning tools and are legally sufficient when
+combined with a LICENSE file in the repository root.)
+
+--------------------------------------------------------------------------------
+Interactive programs — startup notice requirement
+--------------------------------------------------------------------------------
+
+AGPL-3.0 Section 5(d) requires interactive programs to display a notice at
+startup. Minimum viable text:
+
+  <PROJECT_NAME>  Copyright (C) <YYYY>  <YOUR LEGAL NAME or ENTITY>
+  This program comes with ABSOLUTELY NO WARRANTY.
+  This is free software, and you are welcome to redistribute it
+  under certain conditions; see the LICENSE file for details.
+  Source code: https://github.com/<org>/<project>
+
+For web applications, this notice should appear in an "About" page or
+footer that is visible to users of the service (this is what makes AGPL's
+network clause enforceable).
